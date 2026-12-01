@@ -1,18 +1,24 @@
 class Solution {
     public List<String> buildArray(int[] target, int n) {
-        
-        List<String> ans = new ArrayList<>();
-        int i=0;
+        // sabse pahle ahr number ko push karnege , fir ek ek ko check karenge ki wo target se match karega ya nhi . agar match hua toh push warna pop
 
-        for(int num=1; num<= n && i<target.length; num++){
-            ans.add("Push");  // har number ko push kr denge
+        List<String> operations = new ArrayList<>();
+        int j=0;
 
-            if(num ==target[i]){   // agar number target se match kiya toh aage badh jayenge .. kyuki humse use pahle hi push kr diya hai 
-                i++;
-            }else{
-                ans.add("Pop");   // target se nhi match karega toh pop
+        for(int i=1; i<=n; i++){
+            operations.add("Push");
+
+            if(i == target[j]){
+                j++;
+            }
+            else{
+                operations.add("Pop");
+            }
+
+            if(j == target.length){
+                break;
             }
         }
-        return ans;
+        return operations;
     }
 }
