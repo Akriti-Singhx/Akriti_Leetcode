@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0020-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0043-multiply-strings) |
+| [0071-simplify-path](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0071-simplify-path) |
 | [0151-reverse-words-in-a-string](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0316-remove-duplicate-letters](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0394-decode-string) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0225-implement-stack-using-queues) |
