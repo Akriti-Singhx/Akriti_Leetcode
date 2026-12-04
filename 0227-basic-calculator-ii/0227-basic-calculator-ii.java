@@ -45,3 +45,5 @@ class Solution {
         return result;
     }
 }
+
+// agar / ya * hoga toh pahle ye num k sath perform hoga fir previous operator jo ki + ya - tha wo presult me calculate hoga . 
