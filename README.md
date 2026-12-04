@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0043-multiply-strings) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0204-count-primes) |
 | [0365-water-and-jug-problem](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0365-water-and-jug-problem) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0162-find-peak-element) |
 | [0204-count-primes](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0204-count-primes) |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0232-implement-queue-using-stacks) |
