@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0609-find-duplicate-file-in-system](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0609-find-duplicate-file-in-system) |
 | [0649-dota2-senate](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0796-rotate-string) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0496-next-greater-element-i) |
+| [0609-find-duplicate-file-in-system](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0609-find-duplicate-file-in-system) |
 | [0817-linked-list-components](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0817-linked-list-components) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Sliding Window
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0609-find-duplicate-file-in-system](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0609-find-duplicate-file-in-system) |
 | [0682-baseball-game](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
