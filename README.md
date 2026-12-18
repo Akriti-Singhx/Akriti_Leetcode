@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0454-4sum-ii](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0454-4sum-ii) |
 | [0496-next-greater-element-i](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0496-next-greater-element-i) |
 | [0609-find-duplicate-file-in-system](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0609-find-duplicate-file-in-system) |
 | [0817-linked-list-components](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0817-linked-list-components) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0275-h-index-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0454-4sum-ii](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0454-4sum-ii) |
 | [0496-next-greater-element-i](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
