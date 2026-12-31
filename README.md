@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2390-removing-stars-from-a-string](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Ternary Search
 |  |
 | ------- |
@@ -519,4 +521,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/Akriti-Singhx/Akriti_Leetcode/tree/master/2559-count-vowel-strings-in-ranges) |
 <!---LeetCode Topics End-->
